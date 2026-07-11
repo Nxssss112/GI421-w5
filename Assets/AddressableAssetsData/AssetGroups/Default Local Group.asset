@@ -20,6 +20,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ec1be240ce82c2468de2094e46f493d
+    m_Address: Assets/Prefabs/LOD/Moving_LOD.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 602af0f848ca99a4194542b6a8db6eb2, type: 2}
   m_SchemaSet:
